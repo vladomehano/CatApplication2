@@ -1,0 +1,25 @@
+﻿@model CatViewModel
+
+<h1>Edit cat info</h1>
+<hr />
+<form method="post">
+    <div class="form-group">
+        <label for="name"> Cat Name: </label>
+        <input type="text" name="Name" id="name" class="form-control" value="@Model.Name"/>
+    </div>
+    <div class="form-group">
+        <label for="age"> Cat Age: </label>
+        <input type="text" name="Age" id="age" class="form-control" value="@Model.Age" />
+    </div>
+    <div class="form-group">
+        <label for="breed"> Cat Breed: </label>
+        <input type="text" name="Breed" id="breed" class="form-control" value="@Model.Breed" />
+    </div>
+    <div class="form-group">
+        <label for="imageurl"> Cat Image URL: </label>
+        <input type="text" name="ImageURL" id="iamgeurl" class="form-control" value="@Model.ImageURL" />
+    </div>
+    <div class="form-group">
+        <input type="submit" value="submit" class="btn btn-primary" />
+    </div>
+</form>
